@@ -1,0 +1,24 @@
+{
+ "recorded_at": "2026-12-24T21:19:40Z",
+ "dates": {
+  "origin": "JFK",
+  "destination": "Lisbon",
+  "month": "2027-03",
+  "nights": 7
+ },
+ "fare": {
+  "origin": "JFK",
+  "destination": "LIS",
+  "out": "2027-03-01",
+  "back": "2027-03-08"
+ },
+ "hotels": {
+  "city": "Lisbon",
+  "checkin": "2027-03-01",
+  "checkout": "2027-03-08"
+ },
+ "deals": {
+  "origin": "JFK",
+  "to": "Europe"
+ }
+}

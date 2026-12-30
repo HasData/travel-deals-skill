@@ -1,0 +1,17 @@
+{
+  "name": "hasdata-travel-deals",
+  "description": "Travel Deals by HasData: the days that make a trip cheap, the hotels for that week, and what Google thinks of the fare.",
+  "owner": {
+    "name": "HasData",
+    "url": "https://hasdata.com"
+  },
+  "plugins": [
+    {
+      "name": "travel-deals",
+      "source": "./",
+      "description": "Flexible-dates trip planning in your agent: Google Flights fares for every day of a month, hotels with taxes and fees, Google's price level and fare history, deals from your airport and fare watches with HasData Monitors. Nothing is booked.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

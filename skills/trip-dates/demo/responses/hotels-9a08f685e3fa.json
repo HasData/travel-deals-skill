@@ -1,0 +1,224 @@
+{
+ "properties": [
+  {
+   "name": "Ikonik Lisboa",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4.4,
+   "reviews": 2010,
+   "night": 88,
+   "night_before": 85,
+   "total": 616,
+   "total_before": 593
+  },
+  {
+   "name": "The Central House Lisbon Baixa",
+   "type": "hotel",
+   "stars": 2,
+   "rating": 4.3,
+   "reviews": 777,
+   "night": 28,
+   "night_before": 22,
+   "total": 195,
+   "total_before": 155
+  },
+  {
+   "name": "Secret Patio Lisbon",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4,
+   "reviews": 1281,
+   "night": 55,
+   "night_before": 44,
+   "total": 386,
+   "total_before": 308
+  },
+  {
+   "name": "Brown's | Avenue Hotel",
+   "type": "hotel",
+   "stars": 5,
+   "rating": 4.6,
+   "reviews": 296,
+   "night": 214,
+   "night_before": 198,
+   "total": 1497,
+   "total_before": 1384
+  },
+  {
+   "name": "Typical apartment in the center of Lisbon, near the historic center.",
+   "type": "vacation rental",
+   "stars": null,
+   "rating": 4.7258615,
+   "reviews": 116,
+   "night": 105,
+   "night_before": 105,
+   "total": 733,
+   "total_before": 733
+  },
+  {
+   "name": "Lisbon Marriott Hotel",
+   "type": "hotel",
+   "stars": 4,
+   "rating": 4.4,
+   "reviews": 6473,
+   "night": 159,
+   "night_before": 155,
+   "total": 1111,
+   "total_before": 1085
+  },
+  {
+   "name": "Lisbon City Apartments & Suites by City Hotels",
+   "type": "hotel",
+   "stars": null,
+   "rating": 4,
+   "reviews": 382,
+   "night": 57,
+   "night_before": 57,
+   "total": 396,
+   "total_before": 396
+  },
+  {
+   "name": "Radisson Blu Hotel, Lisbon",
+   "type": "hotel",
+   "stars": 4,
+   "rating": 4.1,
+   "reviews": 4975,
+   "night": 96,
+   "night_before": 94,
+   "total": 673,
+   "total_before": 660
+  },
+  {
+   "name": "Apartment 'LxFactory Terrace Lisbon Loft' with Terrace & Wi-Fi",
+   "type": "vacation rental",
+   "stars": null,
+   "rating": 3.7272322,
+   "reviews": 224,
+   "night": 73,
+   "night_before": 71,
+   "total": 510,
+   "total_before": 495
+  },
+  {
+   "name": "Hyatt Regency Lisbon",
+   "type": "hotel",
+   "stars": 5,
+   "rating": 4.4,
+   "reviews": 1141,
+   "night": 235,
+   "night_before": 216,
+   "total": 1643,
+   "total_before": 1512
+  },
+  {
+   "name": "Hotel White Lisboa",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4.5,
+   "reviews": 880,
+   "night": 97,
+   "night_before": 93,
+   "total": 681,
+   "total_before": 651
+  },
+  {
+   "name": "1924 - Queen Room with Shared Bathroom",
+   "type": "vacation rental",
+   "stars": null,
+   "rating": 4.65,
+   "reviews": 8,
+   "night": 25,
+   "night_before": 24,
+   "total": 173,
+   "total_before": 165
+  },
+  {
+   "name": "Lumen Hotel & The Lisbon Light Show",
+   "type": "hotel",
+   "stars": 4,
+   "rating": 4.6,
+   "reviews": 1461,
+   "night": 113,
+   "night_before": 103,
+   "total": 793,
+   "total_before": 720
+  },
+  {
+   "name": "Lost Inn Lisbon Hostel",
+   "type": "hotel",
+   "stars": 1,
+   "rating": 4.6,
+   "reviews": 801,
+   "night": 26,
+   "night_before": 22,
+   "total": 182,
+   "total_before": 152
+  },
+  {
+   "name": "Dom Pedro Lisboa Hotel, a member of Radisson Individuals",
+   "type": "hotel",
+   "stars": 5,
+   "rating": 4.5,
+   "reviews": 2946,
+   "night": 145,
+   "night_before": 143,
+   "total": 1015,
+   "total_before": 1000
+  },
+  {
+   "name": "República Bed & Breakfast",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4.7,
+   "reviews": 250,
+   "night": 84,
+   "night_before": 76,
+   "total": 591,
+   "total_before": 534
+  },
+  {
+   "name": "Lisbon City Hotel by City Hotels",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4,
+   "reviews": 1405,
+   "night": 67,
+   "night_before": 67,
+   "total": 470,
+   "total_before": 470
+  },
+  {
+   "name": "Hotel Príncipe Ávila",
+   "type": "hotel",
+   "stars": null,
+   "rating": 4.7,
+   "reviews": 489,
+   "night": 99,
+   "night_before": 89,
+   "total": 693,
+   "total_before": 626
+  },
+  {
+   "name": "Hills Hotel Lisboa",
+   "type": "hotel",
+   "stars": 4,
+   "rating": 4.1,
+   "reviews": 377,
+   "night": 108,
+   "night_before": 105,
+   "total": 755,
+   "total_before": 737
+  },
+  {
+   "name": "easyHotel Lisbon",
+   "type": "hotel",
+   "stars": 2,
+   "rating": 4.1,
+   "reviews": 2058,
+   "night": 68,
+   "night_before": 56,
+   "total": 475,
+   "total_before": 392
+  }
+ ]
+}

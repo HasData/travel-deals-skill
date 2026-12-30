@@ -1,0 +1,17 @@
+{
+ "data": [
+  {
+   "id": "8aef0a4c-d439-42d5-8698-082fa811300c",
+   "name": "travel-deals · JFK LIS 2027-03-01 2027-03-08",
+   "endpoint": "google_flights",
+   "status": "active",
+   "schedule": {
+    "preset": "24h",
+    "cron": "21 21 * * *",
+    "timezone": "UTC",
+    "nextRunAt": "2026-12-25T21:21:00.000+00:00"
+   },
+   "createdAt": "2026-12-24T21:21:23.207+00:00"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "calendar": [
+  {
+   "outboundDate": "2027-03-01",
+   "returnDate": "2027-03-08",
+   "price": 547
+  },
+  {
+   "outboundDate": "2027-03-02",
+   "returnDate": "2027-03-09",
+   "price": 547
+  },
+  {
+   "outboundDate": "2027-03-03",
+   "returnDate": "2027-03-10",
+   "price": 586
+  },
+  {
+   "outboundDate": "2027-03-04",
+   "returnDate": "2027-03-11",
+   "price": 586
+  },
+  {
+   "outboundDate": "2027-03-05",
+   "returnDate": "2027-03-12",
+   "price": 687
+  },
+  {
+   "outboundDate": "2027-03-06",
+   "returnDate": "2027-03-13",
+   "price": 684
+  },
+  {
+   "outboundDate": "2027-03-07",
+   "returnDate": "2027-03-14",
+   "price": 687
+  },
+  {
+   "outboundDate": "2027-03-08",
+   "returnDate": "2027-03-15",
+   "price": 586
+  },
+  {
+   "outboundDate": "2027-03-09",
+   "returnDate": "2027-03-16",
+   "price": 586
+  },
+  {
+   "outboundDate": "2027-03-10",
+   "returnDate": "2027-03-17",
+   "price": 622
+  },
+  {
+   "outboundDate": "2027-03-11",
+   "returnDate": "2027-03-18",
+   "price": 622
+  },
+  {
+   "outboundDate": "2027-03-12",
+   "returnDate": "2027-03-19",
+   "price": 733
+  },
+  {
+   "outboundDate": "2027-03-13",
+   "returnDate": "2027-03-20",
+   "price": 737
+  },
+  {
+   "outboundDate": "2027-03-14",
+   "returnDate": "2027-03-21",
+   "price": 714
+  },
+  {
+   "outboundDate": "2027-03-15",
+   "returnDate": "2027-03-22",
+   "price": 667
+  },
+  {
+   "outboundDate": "2027-03-16",
+   "returnDate": "2027-03-23",
+   "price": 661
+  },
+  {
+   "outboundDate": "2027-03-17",
+   "returnDate": "2027-03-24",
+   "price": 586
+  },
+  {
+   "outboundDate": "2027-03-18",
+   "returnDate": "2027-03-25",
+   "price": 752
+  },
+  {
+   "outboundDate": "2027-03-19",
+   "returnDate": "2027-03-26",
+   "price": 737
+  },
+  {
+   "outboundDate": "2027-03-20",
+   "returnDate": "2027-03-27",
+   "price": 726
+  },
+  {
+   "outboundDate": "2027-03-21",
+   "returnDate": "2027-03-28",
+   "price": 709
+  },
+  {
+   "outboundDate": "2027-03-22",
+   "returnDate": "2027-03-29",
+   "price": 719
+  },
+  {
+   "outboundDate": "2027-03-23",
+   "returnDate": "2027-03-30",
+   "price": 586
+  },
+  {
+   "outboundDate": "2027-03-24",
+   "returnDate": "2027-03-31",
+   "price": 586
+  },
+  {
+   "outboundDate": "2027-03-25",
+   "returnDate": "2027-04-01",
+   "price": 749
+  },
+  {
+   "outboundDate": "2027-03-26",
+   "returnDate": "2027-04-02",
+   "price": 775
+  },
+  {
+   "outboundDate": "2027-03-27",
+   "returnDate": "2027-04-03",
+   "price": 746
+  },
+  {
+   "outboundDate": "2027-03-28",
+   "returnDate": "2027-04-04",
+   "price": 667
+  },
+  {
+   "outboundDate": "2027-03-29",
+   "returnDate": "2027-04-05",
+   "price": 661
+  },
+  {
+   "outboundDate": "2027-03-30",
+   "returnDate": "2027-04-06",
+   "price": 626
+  },
+  {
+   "outboundDate": "2027-03-31",
+   "returnDate": "2027-04-07",
+   "price": 622
+  }
+ ]
+}

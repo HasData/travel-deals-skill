@@ -1,0 +1,224 @@
+{
+ "properties": [
+  {
+   "name": "The Central House Lisbon Baixa",
+   "type": "hotel",
+   "stars": 2,
+   "rating": 4.3,
+   "reviews": 777,
+   "night": 25,
+   "night_before": 19,
+   "total": 173,
+   "total_before": 134
+  },
+  {
+   "name": "Mouraria 2 - View from French Balcony & Smart Check-in",
+   "type": "vacation rental",
+   "stars": null,
+   "rating": 3.2999997,
+   "reviews": 20,
+   "night": 65,
+   "night_before": 54,
+   "total": 455,
+   "total_before": 375
+  },
+  {
+   "name": "Brown's | Avenue Hotel",
+   "type": "hotel",
+   "stars": 5,
+   "rating": 4.6,
+   "reviews": 296,
+   "night": 176,
+   "night_before": 162,
+   "total": 1233,
+   "total_before": 1135
+  },
+  {
+   "name": "Typical apartment in the center of Lisbon, near the historic center.",
+   "type": "vacation rental",
+   "stars": null,
+   "rating": 4.7258615,
+   "reviews": 116,
+   "night": 102,
+   "night_before": 102,
+   "total": 716,
+   "total_before": 716
+  },
+  {
+   "name": "Radisson Blu Hotel, Lisbon",
+   "type": "hotel",
+   "stars": 4,
+   "rating": 4.1,
+   "reviews": 4975,
+   "night": 95,
+   "night_before": 93,
+   "total": 667,
+   "total_before": 654
+  },
+  {
+   "name": "Lisbon Marriott Hotel",
+   "type": "hotel",
+   "stars": 4,
+   "rating": 4.4,
+   "reviews": 6473,
+   "night": 171,
+   "night_before": 167,
+   "total": 1197,
+   "total_before": 1168
+  },
+  {
+   "name": "1924 - Queen Room with Shared Bathroom",
+   "type": "vacation rental",
+   "stars": null,
+   "rating": 4.65,
+   "reviews": 8,
+   "night": 25,
+   "night_before": 24,
+   "total": 173,
+   "total_before": 165
+  },
+  {
+   "name": "Lumen Hotel & The Lisbon Light Show",
+   "type": "hotel",
+   "stars": 4,
+   "rating": 4.6,
+   "reviews": 1461,
+   "night": 108,
+   "night_before": 96,
+   "total": 756,
+   "total_before": 669
+  },
+  {
+   "name": "Lisbon Wine House - Rooms & Suites",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 3.7,
+   "reviews": 136,
+   "night": 51,
+   "night_before": 44,
+   "total": 357,
+   "total_before": 308
+  },
+  {
+   "name": "InterContinental Lisbon",
+   "type": "hotel",
+   "stars": 5,
+   "rating": 4.6,
+   "reviews": 3031,
+   "night": 186,
+   "night_before": 184,
+   "total": 1305,
+   "total_before": 1290
+  },
+  {
+   "name": "My Story Hotel Rossio",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4.5,
+   "reviews": 806,
+   "night": 109,
+   "night_before": 95,
+   "total": 765,
+   "total_before": 667
+  },
+  {
+   "name": "Secret Patio Lisbon",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4,
+   "reviews": 1281,
+   "night": 59,
+   "night_before": 48,
+   "total": 413,
+   "total_before": 334
+  },
+  {
+   "name": "Charming studio apartment in Graça with a view of the Tagus River",
+   "type": "vacation rental",
+   "stars": null,
+   "rating": 4.8,
+   "reviews": 192,
+   "night": 93,
+   "night_before": 93,
+   "total": 654,
+   "total_before": 654
+  },
+  {
+   "name": "Casa de Cima",
+   "type": "vacation rental",
+   "stars": null,
+   "rating": 4.134706,
+   "reviews": 85,
+   "night": 70,
+   "night_before": 58,
+   "total": 492,
+   "total_before": 409
+  },
+  {
+   "name": "Blue Liberdade Hotel",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4.8,
+   "reviews": 750,
+   "night": 135,
+   "night_before": 132,
+   "total": 945,
+   "total_before": 922
+  },
+  {
+   "name": "easyHotel Lisbon",
+   "type": "hotel",
+   "stars": 2,
+   "rating": 4.1,
+   "reviews": 2058,
+   "night": 65,
+   "night_before": 53,
+   "total": 455,
+   "total_before": 373
+  },
+  {
+   "name": "We Hate F Tourists - Hostel",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4.4,
+   "reviews": 581,
+   "night": 32,
+   "night_before": 26,
+   "total": 222,
+   "total_before": 181
+  },
+  {
+   "name": "Brown's | Downtown Hotel",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4.4,
+   "reviews": 690,
+   "night": 109,
+   "night_before": 103,
+   "total": 760,
+   "total_before": 720
+  },
+  {
+   "name": "Hotel Botânico",
+   "type": "hotel",
+   "stars": 3,
+   "rating": 4.4,
+   "reviews": 891,
+   "night": 69,
+   "night_before": 61,
+   "total": 485,
+   "total_before": 425
+  },
+  {
+   "name": "Holiday Inn Lisbon - Continental by IHG",
+   "type": "hotel",
+   "stars": 4,
+   "rating": 4.1,
+   "reviews": 3408,
+   "night": 98,
+   "night_before": 95,
+   "total": 685,
+   "total_before": 666
+  }
+ ]
+}
