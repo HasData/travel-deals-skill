@@ -25,7 +25,7 @@ Use `python3` (on Windows, `python`).
    - `--no-hotels` skips the hotels (15 credits instead of 35).
    - `--json` gives everything as JSON. `--demo` replays a real recorded search (JFK to Lisbon, March 2027, checked
      December 24, 2026) with no key.
-3. If the engine says `HASDATA_API_KEY` is not set, tell the user to get a key at https://app.hasdata.com (free plan:
+3. If the engine says `HASDATA_API_KEY` is not set, tell the user to get a key at https://app.hasdata.com/sign-up (free plan:
    1,000 credits a month, no card) and set it in their shell, and offer `--demo` meanwhile. Never ask for the key in
    the chat, never print it, never write it to a file.
 4. Show the output as printed (see "Presenting results"). Offer `fare-check` for the dates the user likes.

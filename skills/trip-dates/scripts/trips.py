@@ -145,7 +145,7 @@ class Client:
     def need_key(self):
         if not self.demo and not self.key:
             raise TripError("HASDATA_API_KEY is not set.\n"
-                            "Get a key at https://app.hasdata.com (the free plan gives 1,000 credits a month, no card),\n"
+                            "Get a key at https://app.hasdata.com/sign-up (the free plan gives 1,000 credits a month, no card),\n"
                             "then: export HASDATA_API_KEY=\"your-key\"\nOr try the recorded demo first: add --demo.")
 
     def get(self, kind: str, params: dict):
